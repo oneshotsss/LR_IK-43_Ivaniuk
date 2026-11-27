@@ -13,6 +13,7 @@
     <p>Іванюк Владислав, група ІК-43 · №3 у списку</p>
     <nav class="tabs">
       <a href="#lr4" class="tab">ЛР №4</a>
+      <a href="#lr5" class="tab">ЛР №5</a>
     </nav>
   </header>
 
@@ -37,9 +38,9 @@
       <div class="console">
         <div class="console__bar">
           <span>Console</span>
-          <button id="clear-console" class="console__clear">Очистити</button>
+          <button class="console__clear">Очистити</button>
         </div>
-        <div id="console-output" class="console__out"></div>
+        <div class="console__out"></div>
       </div>
 
       <!-- Завдання 9, варіант 3: калькулятор -->
@@ -82,12 +83,50 @@
       </div>
     </section>
 
+    <!-- ===================== ЛР №5 ===================== -->
+    <section id="lr5" class="lab">
+      <h2>Лабораторна робота №5</h2>
+      <p class="hint">Об'єкти, деструктуризація, callback, стрілочні функції, перебираючі методи масиву. Варіант №3.</p>
+
+      <h3>Практичне завдання №1</h3>
+      <div class="tasks">
+        <button class="task-btn" data-task="l5Object">1. Об'єкт<br><small>завдання 3, 7</small></button>
+        <button class="task-btn" data-task="l5ObjectMethods">2. Методи об'єкта<br><small>завдання 3, 10</small></button>
+        <button class="task-btn" data-task="l5ArrayOfObjects">3. Масив об'єктів<br><small>завдання 3, 8</small></button>
+        <button class="task-btn" data-task="l5Destructuring">4. Деструктуризація<br><small>завдання 3, 7, 10</small></button>
+        <button class="task-btn" data-task="l5Callback">5. Callback<br><small>завдання 3, 9</small></button>
+        <button class="task-btn" data-task="l5Arrow">6. Стрілочні функції<br><small>завдання 3, 6</small></button>
+        <button class="task-btn" data-task="l5ArrowCallbacks">7. Стрілочні як колбеки<br><small>завдання 3, 5, 8</small></button>
+        <button class="task-btn" data-task="l5IterationMethods">8. Перебираючі методи<br><small>завдання 3, 5, 10</small></button>
+      </div>
+
+      <h3>Практичне завдання №2</h3>
+      <div class="tasks">
+        <button class="task-btn" data-task="l5Task2">Завдання №2<br><small>практичні контрольні завдання 1–12</small></button>
+      </div>
+
+      <div class="demo">
+        <p><b>Підтема 7, завдання 5:</b> обробник click — стрілочна функція.</p>
+        <button id="l5-click-btn" class="demo__btn">Натисни мене</button>
+        <span id="l5-click-out" class="demo__out">Кнопку ще не натискали</span>
+      </div>
+
+      <div class="console">
+        <div class="console__bar">
+          <span>Console</span>
+          <button class="console__clear">Очистити</button>
+        </div>
+        <div class="console__out"></div>
+      </div>
+    </section>
+
   </main>
 
   <footer class="footer">© 2026 Іванюк Владислав, ІК-43, ФІОТ</footer>
 
   <script src="js/console-mirror.js"></script>
   <script src="js/lesson-4.js"></script>
+  <script src="js/lesson-5.js"></script>
   <script src="js/calculator.js"></script>
   <script src="js/app.js"></script>
 </body>

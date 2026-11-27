@@ -1,7 +1,8 @@
 // Дублює console.log / console.table / alert у панель на сторінці,
 // щоб результати було видно без відкриття DevTools.
 (function () {
-  const out = () => document.getElementById('console-output');
+  // куди писати: панель Console секції, з якої запущено завдання
+  const out = () => window.__out || document.querySelector('.console__out');
 
   function format(value) {
     if (typeof value === 'string') return value;
@@ -44,8 +45,7 @@
     origAlert(msg);
   };
 
-  window.clearMirror = () => {
-    const box = out();
+  window.clearMirror = (box = out()) => {
     if (box) box.innerHTML = '';
     console.clear();
   };
