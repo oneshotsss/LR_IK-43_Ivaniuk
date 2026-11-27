@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Іванюк Владислав, ІК-43">
+  <title>JS-завдання — Іванюк Владислав, ІК-43</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <h1>Завдання з JavaScript</h1>
+    <p>Іванюк Владислав, група ІК-43 · №3 у списку</p>
+    <nav class="tabs">
+      <a href="#lr4" class="tab">ЛР №4</a>
+    </nav>
+  </header>
+
+  <main class="container">
+
+    <!-- ===================== ЛР №4 ===================== -->
+    <section id="lr4" class="lab">
+      <h2>Лабораторна робота №4</h2>
+      <p class="hint">Натисніть кнопку завдання. Результат виводиться у <b>Console</b> браузера (F12) та у панель нижче.</p>
+
+      <div class="tasks">
+        <button class="task-btn" data-task="task1">Завдання 1<br><small>додатнє / від'ємне / нуль</small></button>
+        <button class="task-btn" data-task="task2">Завдання 2<br><small>пора року (switch)</small></button>
+        <button class="task-btn" data-task="task3">Завдання 3<br><small>Admin / User</small></button>
+        <button class="task-btn" data-task="task4">Завдання 4<br><small>makeTransaction</small></button>
+        <button class="task-btn" data-task="task5">Завдання 5<br><small>checkForSpam</small></button>
+        <button class="task-btn" data-task="task6">Завдання 6<br><small>filterArray</small></button>
+        <button class="task-btn" data-task="task7">Завдання 7<br><small>варіант 3: масив B, вставка</small></button>
+        <button class="task-btn" data-task="task8">Завдання 8<br><small>двовимірний масив</small></button>
+      </div>
+
+      <div class="console">
+        <div class="console__bar">
+          <span>Console</span>
+          <button id="clear-console" class="console__clear">Очистити</button>
+        </div>
+        <div id="console-output" class="console__out"></div>
+      </div>
+
+      <!-- Завдання 9, варіант 3: калькулятор -->
+      <h3>Завдання 9 (варіант 3). Калькулятор</h3>
+      <p class="hint">Операції: +, −, ×, ÷, %, √x, x<sup>y</sup>. Працює і з клавіатури.</p>
+      <div class="calc" id="calc">
+        <div class="calc__display">
+          <div class="calc__expr" id="calc-expr"></div>
+          <div class="calc__value" id="calc-value">0</div>
+        </div>
+        <div class="calc__keys">
+          <button data-action="clear" class="key key--fn">C</button>
+          <button data-action="back" class="key key--fn">⌫</button>
+          <button data-action="sqrt" class="key key--fn">√x</button>
+          <button data-op="/" class="key key--op">÷</button>
+
+          <button data-num="7" class="key">7</button>
+          <button data-num="8" class="key">8</button>
+          <button data-num="9" class="key">9</button>
+          <button data-op="*" class="key key--op">×</button>
+
+          <button data-num="4" class="key">4</button>
+          <button data-num="5" class="key">5</button>
+          <button data-num="6" class="key">6</button>
+          <button data-op="-" class="key key--op">−</button>
+
+          <button data-num="1" class="key">1</button>
+          <button data-num="2" class="key">2</button>
+          <button data-num="3" class="key">3</button>
+          <button data-op="+" class="key key--op">+</button>
+
+          <button data-op="%" class="key key--fn">%</button>
+          <button data-num="0" class="key">0</button>
+          <button data-num="." class="key">.</button>
+          <button data-op="^" class="key key--op">x<sup>y</sup></button>
+
+          <button data-action="sign" class="key key--fn">±</button>
+          <button data-action="equals" class="key key--eq">=</button>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">© 2026 Іванюк Владислав, ІК-43, ФІОТ</footer>
+
+  <script src="js/console-mirror.js"></script>
+  <script src="js/lesson-4.js"></script>
+  <script src="js/calculator.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
